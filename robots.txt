@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://savodim.uz/sitemap.xml
